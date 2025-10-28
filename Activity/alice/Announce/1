@@ -1,0 +1,6 @@
+{
+    "id": "https://domain.here/Actor/alice/Announce/1",
+    "type":"Announce",
+    "actor":"https://domain.here/Actor/alice",
+    "object":"https://domain.here/Actor/alice/Note/1"
+}

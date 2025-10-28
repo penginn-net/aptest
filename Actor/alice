@@ -1,0 +1,23 @@
+{
+    "type": "Person",
+    "id": "https://domain.here/Actor/alice",
+    "inbox": "https://domain.here/Actor/alice/inbox",
+    "sharedInbox": "https://domain.here/Actor/sharedInbox",
+    "outbox": "https://domain.here/Actor/alice/outbox",
+    "followers": "https://domain.here/Actor/alice/followers",
+    "following": "https://domain.here/Actor/alice/following",
+    "featured": "https://domain.here/Actor/alice/featured",
+    "endpoints": {
+        "sharedInbox": "https://domain.here/Actor/sharedInbox"
+    },
+    "publicKey": {
+    "id":"https://domain.here/Actor/alice#mainkey",
+    "owner":"https://domain.here/Actor/alice",
+    "publicKeyPem":"-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx4s+GPWwm0j0axSQ5oJV\nC7nvpO7l9nHk6KfyTDsHCC/QGs4GWXm6AkH7dUc0BEpqoOiD5NCnaFrqYTMXmUFa\nECQqyeB8kbqK97p/sRoQyVJ6/DOxqP180hKGUZ8xKGFFisHGwJV27zWj94Pm7+m7\noCp85pW4boGSQut9Vwedx8nGpXmbc+eYGA0E8jzco4zWbEc7yhR+BsEpdiSHeGW6\n1HwWVzlUQcF9kHzysrlRjiq1adBibAutKuVMVdV37tl4KGH1+merGm79jwr4RSpv\nVNfGaCzWX58vyhWoizKdjgGBZJt4KQ8mZe2My+fQFPyZlSEMJ9Z/J+7I+ZBuJrE1\nKQIDAQAB\n-----END PUBLIC KEY-----"
+    },
+    "url": "https://domain.here/frontend/Actor/alice",
+    "name":"alice",
+    "preferredUsername":"alice",
+    "summary": "<p>Hi!</p>",
+    "manuallyApprovesFollowers": true
+}
